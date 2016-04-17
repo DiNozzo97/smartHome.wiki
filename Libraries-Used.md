@@ -1,5 +1,3 @@
-# Libraries Used
-
 In this Project, we have used a variety of External Libraries, all of which are Licensed under the [MIT License](https://opensource.org/licenses/MIT):
 
 * [Bootstrap 3](https://github.com/twbs/bootstrap) has been used as the responsive Framework behind the website and helps to create a design that works on any device
