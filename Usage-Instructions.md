@@ -1,4 +1,9 @@
-## On Startup
-1. SSH in to the Pi
- * On Windows use a SSH Client e.g. [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
- * On Linux/OSX simply open a terminal and run `ssh pi@smartHome`
+## With a Server Computer
+
+Make sure that the pi and breadboard are all powered and from another device and navigate to [http://smartHome/](http://smartHome/)
+
+Got to login and enter your credentials
+
+`Default Username: testuser@mdx.ac.uk`
+
+`Defualt Password: test`
