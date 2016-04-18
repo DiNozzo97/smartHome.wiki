@@ -4,5 +4,8 @@ In this Project, we have used a variety of External Libraries, all of which are 
 * [Bootstrap-Slider](https://github.com/seiyria/bootstrap-slider) is used for the brightness slider, activated when 'Auto' mode is enabled
 * [Bootstrap-Switch](https://github.com/nostalgiaz/bootstrap-switch) is used in order to theme basic checkboxes in to the customisable switches used throughout the website
 * [Spectrum](https://github.com/bgrins/spectrum) is used throughout the site for all of the colour pickers and is cross browser compatible, unlike the standard HTML colour picker, which is browser dependant
+* [jQuery](https://github.com/jquery/jquery) is used by the other libraries
+* [RPi WS281x](https://github.com/jgarff/rpi_ws281x) is used to control the LEDs
+* [Adafruit Raspberry Pi Python Code](https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code) is ued to control the servos
 
 As well as these, we used the [Twillio API](https://www.twilio.com/) in order to control the text messaging, used in the Doorbell. This is a great API for making/receiving Phone Calls/SMS Messages and although we used a trial account, we highly recommend supporting this company.
