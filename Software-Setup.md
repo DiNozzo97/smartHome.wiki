@@ -14,9 +14,7 @@ Begin by writing the "smartHome.img" File to the SD card following [the guide on
 ## ALL METHODS CONTINUED...
 **Make sure that all of the Software Requirements have been met before continuing**
 
-* Import the Database by entering the following command: `mysql -u root -p smartHouse < /var/www/db.sql` 
-
-**We highly recommend changing the root account password at this stage**
+**We highly recommend changing the root user database password at this stage**
 
 * Add a User in to the 'Users' Table with an MD5 Hash of your password
 
