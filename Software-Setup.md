@@ -1,7 +1,7 @@
 ## Initial Preparation
 Begin by writing the "smartHome.img" File to the SD card following [the guide on raspberrypi.org](https://www.raspberrypi.org/documentation/installation/installing-images/) appropriate to your Operating System.
 
-## Setting Up Remotely
+## Setting up Remotely
 * Windows
  * Download and install an SSH client such as [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
  * Connect to "pi@smartHome" and enter your password when prompted `default: smart`
