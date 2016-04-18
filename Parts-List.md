@@ -36,3 +36,5 @@ Optional:
 * MySQL
 * PHP 5
 * Python 2.7
+* [MySQL for Python](https://sourceforge.net/projects/mysql-python/)
+* [RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)
