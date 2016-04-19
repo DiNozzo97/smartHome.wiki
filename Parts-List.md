@@ -33,6 +33,7 @@ Optional:
 * Pi Cobbler (We used this as it makes it easier to wire up to the correct Pins of the RPi)
 
 ## Software Requirements:
+* [Raspian Jessie](https://www.raspberrypi.org/downloads/raspbian/)
 * Apache 2
 * MySQL
 * PHP 5
