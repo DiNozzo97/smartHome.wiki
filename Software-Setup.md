@@ -14,16 +14,32 @@ Begin by writing the "smartHome.img" File to the SD card following [the guide on
 ## ALL METHODS CONTINUED...
 **Make sure that all of the [Software Requirements](https://github.com/DiNozzo97/smartHome/wiki/Parts-List#software-requirements) have been met before continuing**
 
-* Extract the 'Source Code' directory and place it's contents in your 'www' directory
+* Extract the 'Source Code' directory and place it's contents in your `www` directory
+
+**From this point on it is assumed that your `www` directory is in the `/var/` directory**
 
 * Import the database using `mysql -u root -p smartHouse < smartHouse.sql` (Where 'smartHouse.sql' is the full path to the SQL file, contained in the root of this git)
 
 **We highly recommend changing the root user database password/pi password (`sudo raspi-config`) at this stage**
 
+* Head over to [Twilio](https://twilio.com) and create an account
 
-* Add a User in to the 'Users' Table with an MD5 Hash of your password
+* `nano /var/www/assets/credential.php` and update your Database/Twilio credentials
 
-* Run `nano /var/www/assets/pythonFiles/doorBell.py` and set your Twillio Account Credentials and Phone Numbers
+* `nano /var/www/assets/pythonFiles/doorBell.py` and enter you twilio credentials/phone numbers
 
-* Run `nano /var/www/assets/twillio/mainSMS.php` and enter your Twillio credentials
+* `nano /var/www/assets/pythonFiles/python_asip_client/dataLogger.py` and update the Database credentials (if you changed them!)
 
+* Add a User in to the 'Users' Table with an MD5 Hash of your password (either use the command line or PhpMyAdmin)
+
+Now lets setup the startup script, run the following commands:
+
+`cd`
+
+`mkdir logs`
+
+`sudo crontab -e`
+
+`@reboot sh /var/www/assets/launcher.sh >/home/pi/logs/cronlog 2>&1`
+
+**FINISHED: Now visit [Usage Instructions](https://github.com/DiNozzo97/smartHome/wiki/Usage-Instructions)
