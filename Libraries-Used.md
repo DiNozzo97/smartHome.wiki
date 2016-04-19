@@ -8,6 +8,6 @@ In this project, we have used a variety of external libraries, all of which are 
 * [RPi WS281x](https://github.com/jgarff/rpi_ws281x) is used to control the LEDs,
 * [Adafruit Raspberry Pi Python Code](https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code) is used to control the servos,
 * [ASIP](https://github.com/michaelmargolis/asip) is used on the arduino to communicate with the Pi,
-* [Python ASIP](https://github.com/gbarbon/python-asip) is used to communicate with the arduino,
+* [Python ASIP](https://github.com/gbarbon/python-asip) is used to communicate with the arduino.
 
 As well as these, we used the [Twillio API](https://www.twilio.com/) in order to control the text messaging, used in the Doorbell. This is a great API for making/receiving Phone Calls/SMS Messages and although we used a trial account, we highly recommend supporting this company.
