@@ -1,11 +1,11 @@
-Please find below a list of Parts used in this Project
+Please find below a list of parts used in this project
 
 ## Equipment Used:
 * Soldering Iron
 * Laser Cutter
 * Wire Cutters
 * Screwdriver
-* Drill (for when you realised you missed something off the DXF file, or something doesn't fit 😄)
+* Drill (for when you realized you missed something off the DXF file, or something doesn't fit 😄)
 
 ## Parts Used:
 * 1x Raspberry Pi Model 1 (The NeoPixels Library isn't confirmed to work with the Raspberry Pi Model 2+)
@@ -13,7 +13,7 @@ Please find below a list of Parts used in this Project
 * 3x Thermisters
 * 1x Push Button
 * 1x Green LED
-* 1x Arduino Uno (We used this to read the Thermisters but it is probably easier to use an ADC like the MCP3008)
+* 1x Arduino Uno (We used this to read the Thermistors but it is probably easier to use an ADC like the MCP3008)
 * 6x Neo Pixels
 * 1x Fan
 * 1x Relay Board (We used an 8 Relay Board but that's what we had handy)
@@ -29,7 +29,7 @@ Please find below a list of Parts used in this Project
 * 2x small Butterfly Hinges (for the front and back door)
 
 Optional:
-* ProtoBoard (Make it more Permanent, after testing on the BreadBoard)
+* ProtoBoard (Make it more Permanent, after testing on the bread board)
 * Pi Cobbler (We used this as it makes it easier to wire up to the correct Pins of the RPi)
 
 ## Software Requirements:
