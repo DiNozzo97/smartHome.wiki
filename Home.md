@@ -13,3 +13,4 @@ For a Demo see the [Demo Video](https://youtu.be/3cEG87-J5SY)
 * [[Parts List|Parts List]]
 * [[Hardware Setup|Hardware Setup]]
 * [[Software Setup|Software Setup]]
+* [[Future Implementations|Future Implementations]]
