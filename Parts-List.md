@@ -26,6 +26,7 @@ Please find below a list of Parts used in this Project
 * Adafruit 16-Channel 12-bit PWM/Servo Driver 
 * 1x Light Dependant Resistor
 * Wire (and lots of it!)
+* 2x small Butterfly Hinges (for the front and back door)
 
 Optional:
 * ProtoBoard (Make it more Permanent, after testing on the BreadBoard)
@@ -40,4 +41,4 @@ Optional:
 * [RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)
 
 Optional:
-* PhpMyAdmin (can be used to mangage the databse via a GUI)
+* PhpMyAdmin (can be used to manage the database via a GUI)
