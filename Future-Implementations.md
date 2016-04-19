@@ -2,8 +2,11 @@
 Here we will specify what we're planning to add into the system, this being: new features, tweaks and overhauls.
 We're not promising anything but with the attention the plan has been getting these may occur.
 
+## Temperature Overhaul
+ Currently the user has no control over the temperature, the fan will turn on at a fixed point the user can't adjust. An overhaul to this system would allow the user to control the temperature where the air con turns on and the heating the same. There is also the capability to have individuals to have different preferred temperatures.
+
 ## Movement detectors 
- in each room save movements to a database that then can be viewed as averages?
+ in each room save movements to a database that then can be viewed as averages? Or use as a security measure.
 ## Camera
  at front door to allow for homeowner to communicate with someone at the door from anywhere, and can then unlock the  door at the push of a button.
 ## Subscribe
