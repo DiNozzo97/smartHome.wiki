@@ -1,5 +1,5 @@
 ## Initial Preparation
-Begin by uploading ASIP to your arduino of choice, making sure you've installed the library before trying!
+Begin by uploading the `ASIP IO` example to your arduino of choice, making sure you've installed the library before trying! Next, make sure that your Raspberry Pi is powered and connected to your network (Wifi or Ethernet) and follow the steps below. 
 
 ## Setting up Remotely
 * Windows
