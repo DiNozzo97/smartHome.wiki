@@ -1,5 +1,5 @@
 ## Initial Preparation
-Begin by writing the "smartHome.img" File to the SD card following [the guide on raspberrypi.org](https://www.raspberrypi.org/documentation/installation/installing-images/) appropriate to your Operating System.
+Begin by uploading ASIP to your arduino of choice, making sure you've installed the library before trying!
 
 ## Setting up Remotely
 * Windows
@@ -30,7 +30,7 @@ Begin by writing the "smartHome.img" File to the SD card following [the guide on
 
 * `nano /var/www/assets/pythonFiles/python_asip_client/dataLogger.py` and update the Database credentials (if you changed them!)
 
-* Add a User in to the 'Users' Table with an MD5 Hash of your password (either use the command line or PhpMyAdmin)
+* Add a user in to the 'Users' Table with an MD5 hash of your password (either use the command line or PhpMyAdmin)
 
 Now lets setup the startup script, run the following commands:
 
