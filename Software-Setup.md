@@ -4,12 +4,12 @@ Begin by uploading the `ASIP IO` example to your arduino of choice, making sure 
 ## Setting up Remotely
 * Windows
  * Download and install an SSH client such as [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
- * Connect to "pi@smartHome" and enter your password when prompted `default: smart`
+ * Connect to "pi@smartHome" and enter your password when prompted `default: raspberry`
 * Linux/OSX
- * Simply open a terminal window and enter `ssh pi@smartHome` and enter your password when prompted `default: smart`
+ * Simply open a terminal window and enter `ssh pi@raspberrypi` and enter your password when prompted `default: raspberry`
 
 ## Setting Up from the pi
-* Enter the username "pi" and your password when prompted `default: smart`
+* Enter the username "pi" and your password when prompted `default: raspberry`
 
 ## ALL METHODS CONTINUED...
 **Make sure that all of the [Software Requirements](https://github.com/DiNozzo97/smartHome/wiki/Parts-List#software-requirements) have been met before continuing**
