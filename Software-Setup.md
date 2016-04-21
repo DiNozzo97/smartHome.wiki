@@ -42,4 +42,4 @@ Now lets setup the startup script, run the following commands:
 
 `@reboot sh /var/www/assets/launcher.sh >/home/pi/logs/cronlog 2>&1`
 
-**FINISHED: Now visit [Usage Instructions](https://github.com/DiNozzo97/smartHome/wiki/Usage-Instructions)
+**FINISHED: Now visit [Usage Instructions](https://github.com/DiNozzo97/smartHome/wiki/Usage-Instructions)**
